@@ -62,6 +62,8 @@ A full-stack career guidance platform that analyzes resumes, detects skills, cal
 
 🔗 Repository:
 https://github.com/Agasthya-Hanu/ai-career-copilot
+Live link:
+https://ai-career-copilot-mu.vercel.app
 
 ---
 
@@ -72,6 +74,8 @@ An AI-powered healthcare project that detects Parkinson's Disease using voice an
 
 🔗 Repository:
 https://github.com/Agasthya-Hanu/Parkinson-s-Health-Detection
+Live link:
+https://pd-predict.vercel.app
 
 ---
 
